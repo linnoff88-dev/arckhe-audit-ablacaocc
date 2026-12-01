@@ -8,7 +8,7 @@ Skill de **diagnêÂ³stico** (solo lectura) que audita tu `CLAUDE.md`, tus sk
 
 ## ê°Å¸ââ GuêÂ­a de uso
 
-GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-audit-ablacaocc/
 
 - Skill: [`SKILL.md`](SKILL.md)
 - Base conceptual: [`doc/`](doc/) ê¢â¬â resumen de la charla de Boris Cherny (Y Combinator, un dêÂ­a despuêÂ©s del lanzamiento de Opus 5)
@@ -105,7 +105,7 @@ Diferencia con la skill de al lado: `memory-audit` se ocupa de la **memoria** gu
 ## 4. InstalaciêÂ³n
 
 ```bash
-git clone https://github.com/linnoff88-dev/audit-ablacaocc.git
+git clone https://github.com/linnoff88-dev/arckhe-audit-ablacaocc.git
 mkdir -p ~/.claude/skills/audit-ablacao
 cp arckhe-audit-ablacaocc/SKILL.md ~/.claude/skills/audit-ablacao/SKILL.md
 ```
@@ -242,7 +242,7 @@ gh run watch <run-id> --repo linnoff88-dev/audit-ablacaocc --exit-status
 Confirma que estêÂ¡ publicado antes de decir que lo publicaste:
 
 ```bash
-curl -sI https://linnoff88-dev.github.io/ | head -1   # espera 200
+curl -sI https://linnoff88-dev.github.io/arckhe-audit-ablacaocc/ | head -1   # espera 200
 ```
 
 La primera ejecuciêÂ³n tarda ~1 min. Como la guêÂ­a estêÂ¡ en `guia/`, la URL pêÂºblica termina en `/guia/`.
@@ -252,7 +252,7 @@ La primera ejecuciêÂ³n tarda ~1 min. Como la guêÂ­a estêÂ¡ en `gu
 Cuando la URL de Pages responda, publica en las 3 superficies de ARCKHê (portal, ARCKHêbuscas y catêÂ¡logo PRO):
 
 ```
-/atualiza-portal https://linnoff88-dev.github.io/
+/atualiza-portal https://linnoff88-dev.github.io/arckhe-audit-ablacaocc/
 ```
 
 La skill se encarga de la tarjeta, la portada y del commit + push en los tres repositorios.

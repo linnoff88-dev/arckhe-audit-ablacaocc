@@ -8,7 +8,7 @@ A **diagnostic** (read-only) skill that audits your `CLAUDE.md`, skills, and hoo
 
 ## ðŸ“– User Guide
 
-Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-audit-ablacaocc/
 
 - Skill: [`SKILL.md`](SKILL.md)
 - Conceptual foundation: [`doc/`](doc/) â€” summary of Boris Chernyâ€™s talk (Y Combinator, one day after the launch of Opus 5)
@@ -105,7 +105,7 @@ Nearby distinction: `memory-audit` handles session **memory**. This one handles 
 ## 4. Installation
 
 ```bash
-git clone https://github.com/linnoff88-dev/audit-ablacaocc.git
+git clone https://github.com/linnoff88-dev/arckhe-audit-ablacaocc.git
 mkdir -p ~/.claude/skills/audit-ablacao
 cp arckhe-audit-ablacaocc/SKILL.md ~/.claude/skills/audit-ablacao/SKILL.md
 ```
@@ -242,7 +242,7 @@ gh run watch <run-id> --repo linnoff88-dev/audit-ablacaocc --exit-status
 Confirm before saying itâ€™s published:
 
 ```bash
-curl -sI https://linnoff88-dev.github.io/ | head -1   # expects 200
+curl -sI https://linnoff88-dev.github.io/arckhe-audit-ablacaocc/ | head -1   # expects 200
 ```
 
 The first run takes ~1 min. Since the guide is in `guia/`, the public URL ends in `/guia/`.
@@ -252,7 +252,7 @@ The first run takes ~1 min. Since the guide is in `guia/`, the public URL ends i
 With the Pages URL responding, publish to the 3 ARCKHÉ surfaces (portal, ARCKHÉbuscas, and PRO catalog):
 
 ```
-/atualiza-portal https://linnoff88-dev.github.io/
+/atualiza-portal https://linnoff88-dev.github.io/arckhe-audit-ablacaocc/
 ```
 
 The skill handles the card, cover, and commit + push to all three repositories.
