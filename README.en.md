@@ -107,14 +107,14 @@ Nearby distinction: `memory-audit` handles session **memory**. This one handles 
 ```bash
 git clone https://github.com/linnoff88-dev/audit-ablacaocc.git
 mkdir -p ~/.claude/skills/audit-ablacao
-cp audit-ablacaocc/SKILL.md ~/.claude/skills/audit-ablacao/SKILL.md
+cp arckhe-audit-ablacaocc/SKILL.md ~/.claude/skills/audit-ablacao/SKILL.md
 ```
 
 Or, to install only in the current project:
 
 ```bash
 mkdir -p .claude/skills/audit-ablacao
-cp /caminho/audit-ablacaocc/SKILL.md .claude/skills/audit-ablacao/SKILL.md
+cp /caminho/arckhe-audit-ablacaocc/SKILL.md .claude/skills/audit-ablacao/SKILL.md
 ```
 
 Restart the Claude Code session so it loads the skill.
@@ -172,7 +172,7 @@ The process followed by this repository itself. It applies to any ARCKHÉ skill/
 ### 8.1 Repo structure
 
 ```
-audit-ablacaocc/
+arckhe-audit-ablacaocc/
 â”œâ”€â”€ SKILL.md        # the skill (root = installable with one cp)
 â”œâ”€â”€ README.md       # this file
 â”œâ”€â”€ capa/capa.png   # 1280x720 cover (capa-ARCKHÉ skill)
@@ -234,8 +234,8 @@ jobs:
 Then point Pages to Actions and watch the run:
 
 ```bash
-gh api -X POST repos/linnoff88-dev/audit-ablacaocc/pages -f build_type=workflow \
-  || gh api -X PUT repos/linnoff88-dev/audit-ablacaocc/pages -f build_type=workflow
+gh api -X POST repos/linnoff88-dev/arckhe-audit-ablacaocc/pages -f build_type=workflow \
+  || gh api -X PUT repos/linnoff88-dev/arckhe-audit-ablacaocc/pages -f build_type=workflow
 gh run watch <run-id> --repo linnoff88-dev/audit-ablacaocc --exit-status
 ```
 

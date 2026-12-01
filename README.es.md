@@ -107,14 +107,14 @@ Diferencia con la skill de al lado: `memory-audit` se ocupa de la **memoria** gu
 ```bash
 git clone https://github.com/linnoff88-dev/audit-ablacaocc.git
 mkdir -p ~/.claude/skills/audit-ablacao
-cp audit-ablacaocc/SKILL.md ~/.claude/skills/audit-ablacao/SKILL.md
+cp arckhe-audit-ablacaocc/SKILL.md ~/.claude/skills/audit-ablacao/SKILL.md
 ```
 
 O, para instalarla solo en el proyecto actual:
 
 ```bash
 mkdir -p .claude/skills/audit-ablacao
-cp /caminho/audit-ablacaocc/SKILL.md .claude/skills/audit-ablacao/SKILL.md
+cp /caminho/arckhe-audit-ablacaocc/SKILL.md .claude/skills/audit-ablacao/SKILL.md
 ```
 
 Reinicia la sesiêÂ³n de Claude Code para que cargue la skill.
@@ -172,7 +172,7 @@ Esta es la receta que siguiêÂ³ este mismo repositorio. Sirve para cualquier
 ### 8.1 Estructura del repo
 
 ```
-audit-ablacaocc/
+arckhe-audit-ablacaocc/
 ê¢âÅê¢ââ¬ê¢ââ¬ SKILL.md        # la skill (la raêÂ­z permite instalarla con un cp)
 ê¢âÅê¢ââ¬ê¢ââ¬ README.md       # este archivo
 ê¢âÅê¢ââ¬ê¢ââ¬ capa/capa.png   # portada 1280x720 (skill capa-ARCKHê)
@@ -234,8 +234,8 @@ jobs:
 DespuêÂ©s, configura Pages para usar Actions y sigue la ejecuciêÂ³n:
 
 ```bash
-gh api -X POST repos/linnoff88-dev/audit-ablacaocc/pages -f build_type=workflow \
-  || gh api -X PUT repos/linnoff88-dev/audit-ablacaocc/pages -f build_type=workflow
+gh api -X POST repos/linnoff88-dev/arckhe-audit-ablacaocc/pages -f build_type=workflow \
+  || gh api -X PUT repos/linnoff88-dev/arckhe-audit-ablacaocc/pages -f build_type=workflow
 gh run watch <run-id> --repo linnoff88-dev/audit-ablacaocc --exit-status
 ```
 

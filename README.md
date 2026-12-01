@@ -1,8 +1,8 @@
 # audit-ablacaocc ê¢â¬â auditoria de ablaêÂ§êÂ£o para Claude Code
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -113,14 +113,14 @@ DiferenêÂ§a de vizinhanêÂ§a: `memory-audit` cuida da **memêÂ³ria*
 ```bash
 git clone https://github.com/linnoff88-dev/audit-ablacaocc.git
 mkdir -p ~/.claude/skills/audit-ablacao
-cp audit-ablacaocc/SKILL.md ~/.claude/skills/audit-ablacao/SKILL.md
+cp arckhe-audit-ablacaocc/SKILL.md ~/.claude/skills/audit-ablacao/SKILL.md
 ```
 
 Ou, para instalar sêÂ³ no projeto atual:
 
 ```bash
 mkdir -p .claude/skills/audit-ablacao
-cp /caminho/audit-ablacaocc/SKILL.md .claude/skills/audit-ablacao/SKILL.md
+cp /caminho/arckhe-audit-ablacaocc/SKILL.md .claude/skills/audit-ablacao/SKILL.md
 ```
 
 Reinicie a sessêÂ£o do Claude Code para ele carregar a skill.
@@ -178,7 +178,7 @@ Receita que este prêÂ³prio repositêÂ³rio seguiu. Vale para qualquer sk
 ### 8.1 Estrutura do repo
 
 ```
-audit-ablacaocc/
+arckhe-audit-ablacaocc/
 ê¢âÅê¢ââ¬ê¢ââ¬ SKILL.md        # a skill (raiz = instalêÂ¡vel com um cp)
 ê¢âÅê¢ââ¬ê¢ââ¬ README.md       # este arquivo
 ê¢âÅê¢ââ¬ê¢ââ¬ capa/capa.png   # capa 1280x720 (skill capa-ARCKHê)
@@ -240,8 +240,8 @@ jobs:
 Depois aponte o Pages para o Actions e acompanhe o run:
 
 ```bash
-gh api -X POST repos/linnoff88-dev/audit-ablacaocc/pages -f build_type=workflow \
-  || gh api -X PUT repos/linnoff88-dev/audit-ablacaocc/pages -f build_type=workflow
+gh api -X POST repos/linnoff88-dev/arckhe-audit-ablacaocc/pages -f build_type=workflow \
+  || gh api -X PUT repos/linnoff88-dev/arckhe-audit-ablacaocc/pages -f build_type=workflow
 gh run watch <run-id> --repo linnoff88-dev/audit-ablacaocc --exit-status
 ```
 
@@ -276,6 +276,6 @@ MêÂ©todo e visêÂ£o: Boris Cherny (Anthropic), palestra na Y Combinator
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
