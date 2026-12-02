@@ -167,7 +167,7 @@ En la prêÂ¡ctica, `CLAUDE.md` se queda solo con lo que es verdad **siempre*
 
 ## 8. GuêÂ­a prêÂ¡ctica: publicar en Git y en el portal
 
-Esta es la receta que siguiêÂ³ este mismo repositorio. Sirve para cualquier skill o proyecto de ARCKHê.
+Esta es la receta que siguiêÂ³ este mismo repositorio. Sirve para cualquier skill o proyecto de ARCKHÉ.
 
 ### 8.1 Estructura del repo
 
@@ -175,7 +175,7 @@ Esta es la receta que siguiêÂ³ este mismo repositorio. Sirve para cualquier
 arckhe-audit-ablacaocc/
 ê¢âÅê¢ââ¬ê¢ââ¬ SKILL.md        # la skill (la raêÂ­z permite instalarla con un cp)
 ê¢âÅê¢ââ¬ê¢ââ¬ README.md       # este archivo
-ê¢âÅê¢ââ¬ê¢ââ¬ capa/capa.png   # portada 1280x720 (skill capa-ARCKHê)
+ê¢âÅê¢ââ¬ê¢ââ¬ capa/capa.png   # portada 1280x720 (skill capa-ARCKHÉ)
 ê¢âÅê¢ââ¬ê¢ââ¬ guia/index.html # landing + guêÂ­a self-contained (skill projetos-landing-guia)
 ê¢âÅê¢ââ¬ê¢ââ¬ doc/            # material de referencia
 ê¢ââê¢ââ¬ê¢ââ¬ .github/workflows/pages.yml   # deploy de GitHub Pages mediante Actions
@@ -247,9 +247,9 @@ curl -sI https://linnoff88-dev.github.io/arckhe-audit-ablacaocc/ | head -1   # e
 
 La primera ejecuciêÂ³n tarda ~1 min. Como la guêÂ­a estêÂ¡ en `guia/`, la URL pêÂºblica termina en `/guia/`.
 
-### 8.4 Portal (ARCKHê AI)
+### 8.4 Portal (ARCKHÉ AI)
 
-Cuando la URL de Pages responda, publica en las 3 superficies de ARCKHê (portal, ARCKHêbuscas y catêÂ¡logo PRO):
+Cuando la URL de Pages responda, publica en las 3 superficies de ARCKHÉ (portal, ARCKHÉbuscas y catêÂ¡logo PRO):
 
 ```
 /atualiza-portal https://linnoff88-dev.github.io/arckhe-audit-ablacaocc/
@@ -265,4 +265,4 @@ Publicar = **commit + push a `origin`**. El deploy es automêÂ¡tico mediante
 
 ## CrêÂ©ditos
 
-MêÂ©todo y visiêÂ³n: Boris Cherny (Anthropic), charla en Y Combinator sobre la reducciêÂ³n del 80% del prompt de sistema de Claude Code. ResêÂºmenes y material de referencia en [`doc/`](doc/). Empaquetado como skill por ARCKHê.
+MêÂ©todo y visiêÂ³n: Boris Cherny (Anthropic), charla en Y Combinator sobre la reducciêÂ³n del 80% del prompt de sistema de Claude Code. ResêÂºmenes y material de referencia en [`doc/`](doc/). Empaquetado como skill por ARCKHÉ.
