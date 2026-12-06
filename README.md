@@ -247,7 +247,7 @@ curl -sI https://linnoff88-dev.github.io/arckhe-audit-ablacaocc/guia/ | head -1 
 
 O primeiro run leva ~1 min. Como o guia está em `guia/`, a URL pública termina em `/guia/`.
 
-### 8.4 Portal (https://linnoff88-dev.github.io/arckhe-audit-ablacaocc)
+### 8.4 Portal (https://linnoff88-dev.github.io/arckhe-audit-ablacaocc/)
 
 Com a URL do Pages respondendo, publique nas 3 superfícies ARCKHÉ AI (portal, arckhebuscas e catálogo PRO):
 
